@@ -115,6 +115,9 @@ npm run app:build
 
 Optional `.env` values: `PORT` for the standalone Express API (`npm run server`), and `RESET_SECRET` to change the confirmation code for a full system reset. Keep `.env` local.
 
+> [!IMPORTANT]
+> The app has no sign-in, and the Express API has no authentication and allows CORS. Use it on a trusted computer only, and never expose the API to a network.
+
 ## Project structure
 
 ```text
